@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design of Login and Key Menus Using Scripts and LLMs</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="page-title">Design of Login and Key Menus Using Scripts and LLMs</div>
+
+  <!-- SCREEN 1: Login -->
+  <div class="screen" id="login-screen">
+    <div class="card" id="login-card">
+      <p class="section-label">Secure Access</p>
+      <h1 class="card-heading">Welcome back</h1>
+      <p class="card-sub">Sign in to continue to your main workspace.</p>
+
+      <div class="field">
+        <label class="field-label" for="email">Email or username</label>
+        <input class="field-input" id="email" type="text" placeholder="name@example.com" />
+        <span class="field-error" id="email-err"></span>
+      </div>
+
+      <div class="field">
+        <label class="field-label" for="password">Password or passkey</label>
+        <input class="field-input" id="password" type="password" placeholder="At least 6 characters" />
+        <span class="field-error" id="pw-err"></span>
+      </div>
+
+      <button class="btn-signin" id="sign-in-btn">Sign in</button>
+
+      <div class="card-links">
+        <a href="#" class="link" id="help-link">Need help?</a>
+        <span class="divider">|</span>
+        <a href="#" class="link" id="passkey-link">Use passkey</a>
+      </div>
+
+      <p class="trust-note">
+        Your sign-in is protected. No password is sent to the LLM layer.
+      </p>
+
+      <div class="suggestion-box" id="login-suggestion-box"></div>
+    </div>
+  </div>
+
+  <!-- SCREEN 2: Key Menu -->
+  <div class="screen hidden" id="menu-screen">
+    <div class="card" id="menu-card">
+      <p class="section-label">Main Menu</p>
+      <h2 class="card-heading">Choose your next step</h2>
+      <p class="card-sub">The most useful actions are shown first.</p>
+
+      <div class="menu-list">
+        <button class="menu-btn" data-item="Dashboard">Dashboard</button>
+        <button class="menu-btn" data-item="My Tasks">My Tasks</button>
+        <button class="menu-btn" data-item="Messages">Messages</button>
+        <button class="menu-btn" id="help-me-btn" data-item="Help me choose">Help me choose</button>
+      </div>
+
+      <div class="suggestion-box" id="suggestion-box">
+        Start with My Tasks. It shows the most common action and helps you continue step by step.
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
